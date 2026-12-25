@@ -1,8 +1,8 @@
-:- module(test_chatlinks, []).
+:- module(test_chat_links, []).
 :- use_module(library(plunit)).
 :- use_module(library(lists)).
-:- use_module(library(chatlinks)).
-:- use_module(library(chatlinks/numbers)).
+:- use_module(library(chat_links)).
+:- use_module(library(chat_links/numbers)).
 
 :- begin_tests(numbers).
 
@@ -22,7 +22,7 @@ test(too_short, fail) :- phone_number('+20 100 123', _, _).
 test(short_at_home, all(C == [tn, mr])) :- phone_number('20 100 123', C, _).
 test(no_digits, fail) :- phone_number('call me', _, _).
 test(empty, fail) :- phone_number('', _, _).
-test(countries, true(N == 22)) :- findall(C, chatlinks_numbers:arab_country(C, _, _, _, _), Cs), length(Cs, N).
+test(countries, true(N == 22)) :- findall(C, chat_links_numbers:arab_country(C, _, _, _, _), Cs), length(Cs, N).
 
 :- end_tests(numbers).
 

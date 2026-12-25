@@ -6,7 +6,7 @@
     Licence:  MIT
 */
 
-:- module(chatlinks,
+:- module(chat_links,
           [ chat_link/3,            % ?Service, ?Contact, ?Link
             whatsapp_link/3,        % ?Number, ?Message, ?Link
             phone_number/3,         % +Written, ?Country, -Number
@@ -19,7 +19,7 @@
 :- use_module(library(error)).
 :- use_module(library(utf8)).
 :- use_module(library(dcg/basics), [blanks//0, string//1, eos//0, remainder//1]).
-:- use_module(chatlinks/numbers).
+:- use_module(chat_links/numbers).
 
 /** <module> Links that open a chat, and the telephone numbers in them
 

@@ -1,4 +1,4 @@
-name(chatlinks).
+name(chat_links).
 version('1.0.0').
 title('WhatsApp and chat links, phone numbers').
 keywords([whatsapp, telegram, phone, telephone, link, e164, arabic]).
@@ -6,5 +6,5 @@ author('ArabyBot', 'support@arabybot.com').
 maintainer('ArabyBot', 'support@arabybot.com').
 packager('ArabyBot', 'support@arabybot.com').
 home('https://arabybot.com/tools/whatsapp-link-checker?lang=en').
-download('https://github.com/arabybot/chatlinks-prolog.git').
+download('https://github.com/arabybot/chat_links.git').
 requires(prolog >= '9.0.0').

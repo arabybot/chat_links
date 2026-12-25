@@ -1,4 +1,4 @@
-# chatlinks
+# chat_links
 
 WhatsApp and other chat links, and the telephone numbers in them, for SWI-Prolog.
 
@@ -7,8 +7,8 @@ the way WhatsApp reads it. This pack writes such links, reads them back, says wh
 number that was meant.
 
 ```prolog
-?- pack_install(chatlinks).
-?- use_module(library(chatlinks)).
+?- pack_install(chat_links).
+?- use_module(library(chat_links)).
 
 ?- whatsapp_link('+20 100 123 4567', 'Is it still available?', Link).
 Link = 'https://wa.me/201001234567?text=Is%20it%20still%20available%3F'.
@@ -58,7 +58,7 @@ December 2026. Whether a number is in use, or has WhatsApp, only WhatsApp knows.
 ## Tests
 
 ```shell
-swipl -p library=prolog -g "load_files('tests/test_chatlinks.pl', []), run_tests" -t halt
+swipl -p library=prolog -g "load_files('tests/test_chat_links.pl', []), run_tests" -t halt
 ```
 
 They run on SWI-Prolog 9.0, 9.2, 10.0 and the latest release.
@@ -68,6 +68,6 @@ They run on SWI-Prolog 9.0, 9.2, 10.0 and the latest release.
 [ArabyBot](https://arabybot.com/?lang=en), a messaging platform for business from Cairo. For one link at a time there
 is a [WhatsApp link checker](https://arabybot.com/tools/whatsapp-link-checker?lang=en) in the browser. The pack is
 written with the help of an AI assistant (Claude). Questions and faults:
-[open an issue](https://github.com/arabybot/chatlinks-prolog/issues).
+[open an issue](https://github.com/arabybot/chat_links/issues).
 
 MIT License. It has no connection with the companies behind the apps, whose names belong to them.

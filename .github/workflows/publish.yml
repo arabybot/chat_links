@@ -11,5 +11,5 @@ jobs:
     container: swipl:stable
     steps:
       - run: apt-get update -qq && apt-get install -y -qq git ca-certificates
-      - run: swipl --on-error=status -g "pack_publish('https://github.com/$GITHUB_REPOSITORY.git', [pack(chatlinks), version('${GITHUB_REF_NAME#V}'), interactive(false)])" -t halt
+      - run: swipl --on-error=status -g "pack_publish('https://github.com/$GITHUB_REPOSITORY.git', [pack(chat_links), version('${GITHUB_REF_NAME#V}'), interactive(false)])" -t halt
         shell: bash

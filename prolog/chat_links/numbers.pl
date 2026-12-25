@@ -5,7 +5,7 @@
     and `alt(Patterns)` one of these patterns.
 */
 
-:- module(chatlinks_numbers, [arab_country/5, number_length/2]).
+:- module(chat_links_numbers, [arab_country/5, number_length/2]).
 
 %!  arab_country(?Country, ?Name, ?Code, ?HomeZero, ?Patterns)
 %
